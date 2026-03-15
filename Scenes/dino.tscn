@@ -1,0 +1,249 @@
+[gd_scene format=3 uid="uid://2q5lxqh1qhm4"]
+
+[ext_resource type="Script" uid="uid://brxfhcaxw3qo0" path="res://Scenes/dino.gd" id="1_8s00x"]
+[ext_resource type="Texture2D" uid="uid://df0a036wmyq26" path="res://assets/dino/attacking/Minotaur_01_Attacking_000.png" id="1_vyv3d"]
+[ext_resource type="Texture2D" uid="uid://crf0b0bbrh0ug" path="res://assets/dino/attacking/Minotaur_01_Attacking_001.png" id="2_y1jkj"]
+[ext_resource type="Texture2D" uid="uid://6jv1k1edqb22" path="res://assets/dino/attacking/Minotaur_01_Attacking_002.png" id="3_pdqs7"]
+[ext_resource type="Texture2D" uid="uid://dappxj7caumxb" path="res://assets/dino/attacking/Minotaur_01_Attacking_003.png" id="4_ry651"]
+[ext_resource type="Texture2D" uid="uid://bryb408jdwxeg" path="res://assets/dino/attacking/Minotaur_01_Attacking_004.png" id="5_e0ofm"]
+[ext_resource type="Texture2D" uid="uid://re1rtvl5t7p2" path="res://assets/dino/attacking/Minotaur_01_Attacking_005.png" id="6_jxmxe"]
+[ext_resource type="Texture2D" uid="uid://cjdmjvr1iaolt" path="res://assets/dino/attacking/Minotaur_01_Attacking_006.png" id="7_37hnk"]
+[ext_resource type="Texture2D" uid="uid://0i7sigovxfwn" path="res://assets/dino/attacking/Minotaur_01_Attacking_007.png" id="8_v8g2p"]
+[ext_resource type="Texture2D" uid="uid://0frfc427bam8" path="res://assets/dino/attacking/Minotaur_01_Attacking_008.png" id="9_7443p"]
+[ext_resource type="Texture2D" uid="uid://cfibgyqagdkkh" path="res://assets/dino/attacking/Minotaur_01_Attacking_009.png" id="10_ypusx"]
+[ext_resource type="Texture2D" uid="uid://dxy8g4g0plble" path="res://assets/dino/attacking/Minotaur_01_Attacking_010.png" id="11_ewg81"]
+[ext_resource type="Texture2D" uid="uid://hrhy0y713dcf" path="res://assets/dino/attacking/Minotaur_01_Attacking_011.png" id="12_vfgd7"]
+[ext_resource type="Texture2D" uid="uid://cn76heyypsj8j" path="res://assets/dino/dying/Minotaur_01_Dying_000.png" id="13_l3uo5"]
+[ext_resource type="Texture2D" uid="uid://cgs7pjxllhil3" path="res://assets/dino/dying/Minotaur_01_Dying_001.png" id="14_q1sd5"]
+[ext_resource type="Texture2D" uid="uid://dtjirokme0h52" path="res://assets/dino/dying/Minotaur_01_Dying_002.png" id="15_3fmxt"]
+[ext_resource type="Texture2D" uid="uid://bl3huqtmew7jo" path="res://assets/dino/dying/Minotaur_01_Dying_003.png" id="16_2xwnu"]
+[ext_resource type="Texture2D" uid="uid://cx31q8y443dy7" path="res://assets/dino/dying/Minotaur_01_Dying_004.png" id="17_4fmm0"]
+[ext_resource type="Texture2D" uid="uid://fcu6sbh2xrss" path="res://assets/dino/dying/Minotaur_01_Dying_005.png" id="18_h661n"]
+[ext_resource type="Texture2D" uid="uid://dsaolcol1duco" path="res://assets/dino/dying/Minotaur_01_Dying_006.png" id="19_1db1b"]
+[ext_resource type="Texture2D" uid="uid://cj3dpnqo2wi3m" path="res://assets/dino/dying/Minotaur_01_Dying_007.png" id="20_cvob8"]
+[ext_resource type="Texture2D" uid="uid://dt5lesbaym5m0" path="res://assets/dino/dying/Minotaur_01_Dying_008.png" id="21_ktfvk"]
+[ext_resource type="Texture2D" uid="uid://cgmt21jqv7m13" path="res://assets/dino/dying/Minotaur_01_Dying_009.png" id="22_akfmn"]
+[ext_resource type="Texture2D" uid="uid://keopcn04xfsl" path="res://assets/dino/dying/Minotaur_01_Dying_010.png" id="23_h10nu"]
+[ext_resource type="Texture2D" uid="uid://b7ggfl0dqlcqy" path="res://assets/dino/dying/Minotaur_01_Dying_011.png" id="24_04mbu"]
+[ext_resource type="Texture2D" uid="uid://gtmeuxighf7l" path="res://assets/dino/dying/Minotaur_01_Dying_012.png" id="25_okm0b"]
+[ext_resource type="Texture2D" uid="uid://b7nv7tr0bqp64" path="res://assets/dino/dying/Minotaur_01_Dying_013.png" id="26_h0w3p"]
+[ext_resource type="Texture2D" uid="uid://ds8e2sli0vdyh" path="res://assets/dino/dying/Minotaur_01_Dying_014.png" id="27_e8t1g"]
+[ext_resource type="Texture2D" uid="uid://bdm3x4e5pejnd" path="res://assets/dino/hurt/Minotaur_01_Hurt_000.png" id="28_g6a48"]
+[ext_resource type="Texture2D" uid="uid://ueijyn752o3k" path="res://assets/dino/hurt/Minotaur_01_Hurt_001.png" id="29_7gtf6"]
+[ext_resource type="Texture2D" uid="uid://w1crory2wp6k" path="res://assets/dino/hurt/Minotaur_01_Hurt_002.png" id="30_nqf21"]
+[ext_resource type="Texture2D" uid="uid://bn3xq2uiwl57w" path="res://assets/dino/hurt/Minotaur_01_Hurt_003.png" id="31_3piqk"]
+[ext_resource type="Texture2D" uid="uid://bf7atxf3rkhx5" path="res://assets/dino/hurt/Minotaur_01_Hurt_004.png" id="32_ludmb"]
+[ext_resource type="Texture2D" uid="uid://cqy36kg3c1np" path="res://assets/dino/hurt/Minotaur_01_Hurt_005.png" id="33_q6tef"]
+[ext_resource type="Texture2D" uid="uid://dgwdcf4bwppow" path="res://assets/dino/hurt/Minotaur_01_Hurt_006.png" id="34_qpl5d"]
+[ext_resource type="Texture2D" uid="uid://dvcdmkjm8yxcj" path="res://assets/dino/hurt/Minotaur_01_Hurt_007.png" id="35_a76lw"]
+[ext_resource type="Texture2D" uid="uid://f5htf1m0tgly" path="res://assets/dino/hurt/Minotaur_01_Hurt_008.png" id="36_mjg0p"]
+[ext_resource type="Texture2D" uid="uid://bbv36r73oim1q" path="res://assets/dino/hurt/Minotaur_01_Hurt_009.png" id="37_2y008"]
+[ext_resource type="Texture2D" uid="uid://bmtelagfd83aa" path="res://assets/dino/hurt/Minotaur_01_Hurt_010.png" id="38_l8hnp"]
+[ext_resource type="Texture2D" uid="uid://c80q6gyjps2dc" path="res://assets/dino/hurt/Minotaur_01_Hurt_011.png" id="39_6b1m4"]
+[ext_resource type="Texture2D" uid="uid://cnbiog2jfs6w0" path="res://assets/dino/idle/Minotaur_01_Idle_000.png" id="40_ho740"]
+[ext_resource type="Texture2D" uid="uid://gi6oll4n1y2o" path="res://assets/dino/idle/Minotaur_01_Idle_001.png" id="41_8s00x"]
+[ext_resource type="Texture2D" uid="uid://dl2p3m17khpdu" path="res://assets/dino/idle/Minotaur_01_Idle_002.png" id="42_vfve3"]
+[ext_resource type="Texture2D" uid="uid://g4v5343dr8wl" path="res://assets/dino/idle/Minotaur_01_Idle_003.png" id="43_opbxl"]
+[ext_resource type="Texture2D" uid="uid://tlqnyiu725mu" path="res://assets/dino/idle/Minotaur_01_Idle_004.png" id="44_rju3d"]
+[ext_resource type="AudioStream" uid="uid://c6pbdai84tb36" path="res://Sounds/jump.mp3" id="113_ry651"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_00v8p"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_vyv3d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_y1jkj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_pdqs7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ry651")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_e0ofm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_jxmxe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_37hnk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_v8g2p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_7443p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ypusx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ewg81")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_vfgd7")
+}],
+"loop": false,
+"name": &"attacking",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_l3uo5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_q1sd5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_3fmxt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_2xwnu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_4fmm0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_h661n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_1db1b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_cvob8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_ktfvk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_akfmn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_h10nu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_04mbu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_okm0b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_h0w3p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_e8t1g")
+}],
+"loop": false,
+"name": &"dying",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("28_g6a48")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_7gtf6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_nqf21")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_3piqk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_ludmb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_q6tef")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_qpl5d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_a76lw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_mjg0p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_2y008")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_l8hnp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_6b1m4")
+}],
+"loop": false,
+"name": &"hurt",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("40_ho740")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_8s00x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_vfve3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_opbxl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_rju3d")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ud3ru"]
+size = Vector2(335.5, 404)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_abm5b"]
+size = Vector2(532, 402)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8s00x"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vfve3"]
+bg_color = Color(0.5254902, 0.16862746, 0.05882353, 1)
+
+[node name="dino" type="CharacterBody2D" unique_id=819724571]
+process_mode = 3
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_8s00x")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1969224252]
+texture_filter = 1
+position = Vector2(17.5, -5.25)
+sprite_frames = SubResource("SpriteFrames_00v8p")
+animation = &"attacking"
+autoplay = "idle"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="AnimatedSprite2D" unique_id=133872380]
+stream = ExtResource("113_ry651")
+
+[node name="JumpLoopCol" type="CollisionShape2D" parent="." unique_id=1333226387]
+position = Vector2(32.25, -4.5)
+shape = SubResource("RectangleShape2D_ud3ru")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1949651675]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2055308416]
+position = Vector2(56, -3)
+shape = SubResource("RectangleShape2D_abm5b")
+
+[node name="HealthBar" type="ProgressBar" parent="." unique_id=1483129883]
+offset_left = -198.0
+offset_top = -284.0
+offset_right = 294.0
+offset_bottom = -229.0
+theme_override_styles/background = SubResource("StyleBoxFlat_8s00x")
+theme_override_styles/fill = SubResource("StyleBoxFlat_vfve3")
+max_value = 5.0
+value = 5.0

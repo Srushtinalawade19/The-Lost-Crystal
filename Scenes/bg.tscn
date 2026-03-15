@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://b1fue84hjnsug"]
+
+[ext_resource type="Texture2D" uid="uid://cu8y41ymc6o73" path="res://assets/scene_bg1/Plan 5.png" id="2_k2fby"]
+[ext_resource type="Texture2D" uid="uid://btp1jol4an68s" path="res://assets/scene_bg1/Plan 4.png" id="3_gtuxm"]
+[ext_resource type="Texture2D" uid="uid://dlrs8tnnl8gse" path="res://assets/scene_bg1/Plan 3.png" id="4_hjmtd"]
+[ext_resource type="Texture2D" uid="uid://ckutcmfgod3ml" path="res://assets/scene_bg1/Plan 2.png" id="5_r34lr"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3hex7"]
+load_path = "res://.godot/imported/Plan 0.png-e62c71d6d04611dd3377222c8db94c89.ctex"
+
+[node name="Bg" type="ParallaxBackground" unique_id=1655224027]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2016968719]
+scale = Vector2(0.5017422, 0.4976744)
+texture = SubResource("CompressedTexture2D_3hex7")
+centered = false
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="." unique_id=459582932]
+motion_scale = Vector2(0.6, 1)
+motion_mirroring = Vector2(576, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer" unique_id=243758729]
+texture = ExtResource("2_k2fby")
+centered = false
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="." unique_id=1387682998]
+motion_scale = Vector2(0.7, 1)
+motion_mirroring = Vector2(576, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer2" unique_id=1201646560]
+texture = ExtResource("3_gtuxm")
+centered = false
+
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="." unique_id=1126345960]
+motion_scale = Vector2(0.8, 1)
+motion_mirroring = Vector2(576, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer3" unique_id=596114172]
+texture = ExtResource("4_hjmtd")
+centered = false
+
+[node name="ParallaxLayer4" type="ParallaxLayer" parent="." unique_id=786595754]
+motion_scale = Vector2(0.9, 1)
+motion_mirroring = Vector2(576, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer4" unique_id=456189047]
+texture = ExtResource("5_r34lr")
+centered = false

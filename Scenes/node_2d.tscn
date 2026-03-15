@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dcd5osr06nah5"]
+
+[ext_resource type="PackedScene" uid="uid://2q5lxqh1qhm4" path="res://Scenes/dino.tscn" id="1_j2wod"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v1qfn"]
+size = Vector2(765.5, 20)
+
+[node name="Node2D" type="Node2D" unique_id=221627386]
+
+[node name="Dino" parent="." unique_id=819724571 instance=ExtResource("1_j2wod")]
+position = Vector2(244, 393)
+slide_on_ceiling = false
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1671760048]
+position = Vector2(91, 393)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=137892892]
+position = Vector2(177.25, 301)
+shape = SubResource("RectangleShape2D_v1qfn")

@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://co05v76g04bpf"]
+
+[ext_resource type="Texture2D" uid="uid://dl6jyj02rm2ja" path="res://assets/ryn/attack/left.png" id="1_a2258"]
+[ext_resource type="Texture2D" uid="uid://cayf2w0h1u86h" path="res://assets/ryn/attack/right.png" id="2_1xsix"]
+[ext_resource type="Texture2D" uid="uid://cuqwsum55kasy" path="res://assets/ryn/attack/jump.png" id="3_rftc2"]
+[ext_resource type="Texture2D" uid="uid://ch2wlbpr1ykyq" path="res://assets/ryn/attack/attack.png" id="4_61f8s"]
+
+[node name="HUD" type="CanvasLayer" unique_id=1570594016]
+
+[node name="BtnLeft" type="TouchScreenButton" parent="." unique_id=648477649]
+position = Vector2(-4.000001, 473)
+scale = Vector2(0.4, 0.39)
+texture_normal = ExtResource("1_a2258")
+action = "move_left"
+
+[node name="BtnRight" type="TouchScreenButton" parent="." unique_id=713415678]
+position = Vector2(124, 479)
+scale = Vector2(0.4, 0.4)
+texture_normal = ExtResource("2_1xsix")
+action = "move_right"
+
+[node name="BtnJump" type="TouchScreenButton" parent="." unique_id=688791612]
+position = Vector2(999.99994, 345)
+scale = Vector2(0.45952374, 0.456229)
+texture_normal = ExtResource("3_rftc2")
+action = "jump"
+
+[node name="BtnAttack" type="TouchScreenButton" parent="." unique_id=1608057059]
+position = Vector2(905.00006, 467)
+scale = Vector2(0.4, 0.427)
+texture_normal = ExtResource("4_61f8s")
+action = "attacking"

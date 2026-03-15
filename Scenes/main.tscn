@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://ufg2alf4e144"]
+
+[ext_resource type="PackedScene" uid="uid://b1fue84hjnsug" path="res://Scenes/bg.tscn" id="1_8gbba"]
+[ext_resource type="Script" uid="uid://cbkmog4l42fg8" path="res://Scenes/main.gd" id="1_kry3j"]
+[ext_resource type="PackedScene" uid="uid://bjn1qkvr8yao" path="res://Scenes/ground.tscn" id="2_jjvhh"]
+[ext_resource type="PackedScene" uid="uid://2q5lxqh1qhm4" path="res://Scenes/dino.tscn" id="3_kry3j"]
+[ext_resource type="PackedScene" uid="uid://dh4bxxgeylqgt" path="res://Scenes/ryn.tscn" id="4_jjvhh"]
+[ext_resource type="Texture2D" uid="uid://ceqnp73kc784y" path="res://assets/ryn/attack/Level1_complete.png" id="6_21xkr"]
+[ext_resource type="PackedScene" uid="uid://co05v76g04bpf" path="res://hud.tscn" id="7_6bp64"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kry3j"]
+size = Vector2(20, 654)
+
+[node name="main" type="Node" unique_id=1464321804]
+script = ExtResource("1_kry3j")
+
+[node name="ground" parent="." unique_id=1045460252 instance=ExtResource("2_jjvhh")]
+position = Vector2(0, 5)
+scale = Vector2(2, 2)
+
+[node name="dino" parent="." unique_id=819724571 instance=ExtResource("3_kry3j")]
+position = Vector2(1758, 260)
+
+[node name="ryn" parent="." unique_id=1072376219 instance=ExtResource("4_jjvhh")]
+position = Vector2(244, 456)
+scale = Vector2(0.4, 0.4)
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=2114653397]
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=863548970]
+motion_mirroring = Vector2(576, 0)
+
+[node name="Bg" parent="ParallaxBackground/ParallaxLayer" unique_id=1655224027 instance=ExtResource("1_8gbba")]
+scale = Vector2(2, 2)
+transform = Transform2D(2, 0, 0, 2, 0, 0)
+
+[node name="LeftWall" type="StaticBody2D" parent="." unique_id=171865043]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LeftWall" unique_id=953832456]
+position = Vector2(-7, 327)
+shape = SubResource("RectangleShape2D_kry3j")
+
+[node name="RightWall" type="StaticBody2D" parent="." unique_id=504100833]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RightWall" unique_id=989177565]
+position = Vector2(2306, 325)
+shape = SubResource("RectangleShape2D_kry3j")
+
+[node name="WinScreen" type="CanvasLayer" parent="." unique_id=1061088847]
+
+[node name="ColorRect" type="ColorRect" parent="WinScreen" unique_id=1830042367]
+offset_right = 2316.0
+offset_bottom = 668.0
+color = Color(0, 0, 0, 0.5882353)
+
+[node name="TextureRect" type="TextureRect" parent="WinScreen" unique_id=662565942]
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(0.43, 0.43)
+texture = ExtResource("6_21xkr")
+
+[node name="Button" type="Button" parent="WinScreen" unique_id=1087057289]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="HUD" parent="." unique_id=1570594016 instance=ExtResource("7_6bp64")]
+
+[connection signal="pressed" from="WinScreen/Button" to="." method="_on_button_pressed"]
